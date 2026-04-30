@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sir Magdi Yacoub — Cardiothoracic Surgeon & Humanitarian</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oxford: { 50: '#E8EDF3', 100: '#C5D1E3', 200: '#8FA3C7', 300: '#5975AB', 400: '#2D4E82', 500: '#002147', 600: '#001D3D', 700: '#001630', 800: '#001023', 900: '#000A16' },
+            teal: { 50: '#E6F5F5', 100: '#B3E0E0', 200: '#80CCCC', 300: '#4DB8B8', 400: '#26A6A6', 500: '#008080', 600: '#006666', 700: '#004D4D', 800: '#003333', 900: '#001A1A' },
+            sterile: '#FFFFFF',
+            pearl: '#F8F9FA',
+            slate: { 50: '#F8FAFC', 100: '#F1F5F9', 200: '#E2E8F0', 300: '#CBD5E1', 400: '#94A3B8', 500: '#64748B', 600: '#475569', 700: '#334155', 800: '#1E293B', 900: '#0F172A' }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #FFFFFF; color: #1E293B; overflow-x: hidden; }
+
+    /* Scroll Reveal */
+    .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s cubic-bezier(0.5,0,0,1), transform 0.8s cubic-bezier(0.5,0,0,1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* Glassmorphic Navbar */
+    .nav-glass { background: rgba(255,255,255,0.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid rgba(0,33,71,0.06); }
+    .nav-scrolled { box-shadow: 0 4px 30px rgba(0,33,71,0.08); }
+
+    /* Timeline */
+    .timeline-line { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, #002147, #008080); transform: translateX(-50%); }
+    @media (max-width: 768px) { .timeline-line { left: 24px; } }
+
+    .timeline-dot { width: 16px; height: 16px; border-radius: 50%; border: 3px solid #002147; background: #FFFFFF; position: absolute; left: 50%; top: 28px; transform: translateX(-50%); z-index: 2; transition: all 0.4s ease; }
+    .timeline-dot.active-dot { background: #008080; border-color: #008080; box-shadow: 0 0 0 4px rgba(0,128,128,0.2); }
+    @media (max-width: 768px) { .timeline-dot { left: 24px; } }
+
+    /* Animated Counter */
+    .counter-value { font-variant-numeric: tabular-nums; }
+
+    /* Decorative Stripe */
+    .stripe-oxford { background: repeating-linear-gradient(90deg, #002147, #002147 2px, transparent 2px, transparent 8px); }
+
+    /* Card Hover */
+    .card-hover { transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.3s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -12px rgba(0,33,71,0.15); }
+
+    /* Search Highlight */
+    .search-highlight { background: rgba(0,128,128,0.12); border-radius: 2px; padding: 0 2px; }
+
+    /* Subtle pulse for CTA */
+    @keyframes gentle-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(0,128,128,0.3); } 50% { box-shadow: 0 0 0 8px rgba(0,128,128,0); } }
+    .pulse-teal { animation: gentle-pulse 3s infinite; }
+
+    /* Hero gradient overlay */
+    .hero-overlay { background: linear-gradient(135deg, rgba(0,33,71,0.92) 0%, rgba(0,33,71,0.75) 40%, rgba(0,128,128,0.45) 100%); }
+
+    /* Scroll indicator */
+    @keyframes scroll-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+    .scroll-indicator { animation: scroll-bounce 2s ease-in-out infinite; }
+
+    /* Focus styles for accessibility */
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #008080; outline-offset: 2px; border-radius: 4px; }
+
+    /* Selection */
+    ::selection { background: rgba(0,128,128,0.2); color: #002147; }
+
+    /* Smooth image load */
+    img { transition: opacity 0.5s ease; }
+
+    /* Print styles */
+    @media print { .nav-glass, .scroll-indicator { display: none; } .reveal { opacity: 1; transform: none; } }
+
+    /* Awards search */
+    .award-hidden { display: none; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- ============ SKIP LINK (Accessibility) ============ -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-oxford-500 focus:text-white focus:px-4 focus:py-2 focus:rounded">Skip to main content</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar" class="nav-glass fixed top-0 left-0 right-0 z-50 transition-all duration-300" role="navigation" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center gap-3 group" aria-label="Sir Magdi Yacoub - Home">
+        <div class="w-10 h-10 rounded-full bg-oxford-500 flex items-center justify-center">
+          <span class="font-display text-white text-lg font-bold">MY</span>
+        </div>
+        <div class="hidden sm:block">
+          <span class="font-display text-oxford-500 text-lg font-semibold tracking-tight">Sir Magdi Yacoub</span>
+          <span class="block text-[10px] text-slate-400 tracking-widest uppercase font-medium">OM • FRS • FRCS</span>
+        </div>
+      </a>
+      <!-- Desktop Nav -->
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="#biography" class="text-sm font-medium text-slate-600 hover:text-oxford-500 transition-colors duration-200">Biography</a>
+        <a href="#innovations" class="text-sm font-medium text-slate-600 hover:text-oxford-500 transition-colors duration-200">Innovations</a>
+        <a href="#philanthropy" class="text-sm font-medium text-slate-600 hover:text-oxford-500 transition-colors duration-200">Philanthropy</a>
+        <a href="#awards" class="text-sm font-medium text-slate-600 hover:text-oxford-500 transition-colors duration-200">Awards</a>
+        <a href="#research" class="text-sm font-medium text-slate-600 hover:text-oxford-500 transition-colors duration-200">Research</a>
+        <a href="#contact" class="inline-flex items-center gap-2 bg-oxford-500 text-white text-sm font-medium px-5 py-2.5 rounded-lg hover:bg-oxford-600 transition-colors duration-200">
+          <span class="iconify" data-icon="mdi:email-outline" data-width="16"></span>
+          Contact
+        </a>
+      </div>
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="iconify text-oxford-500" data-icon="mdi:menu" data-width="24" id="menu-icon"></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden hidden bg-white border-t border-slate-100 px-6 py-4">
+      <div class="flex flex-col gap-3">
+        <a href="#biography" class="mobile-link text-sm font-medium text-slate-600 hover:text-oxford-500 py-2">Biography</a>
+        <a href="#innovations" class="mobile-link text-sm font-medium text-slate-600 hover:text-oxford-500 py-2">Innovations</a>
+        <a href="#philanthropy" class="mobile-link text-sm font-medium text-slate-600 hover:text-oxford-500 py-2">Philanthropy</a>
+        <a href="#awards" class="mobile-link text-sm font-medium text-slate-600 hover:text-oxford-500 py-2">Awards</a>
+        <a href="#research" class="mobile-link text-sm font-medium text-slate-600 hover:text-oxford-500 py-2">Research</a>
+        <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-oxford-500 text-white text-sm font-medium px-5 py-2.5 rounded-lg mt-2">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+      <!-- Background Image -->
+      <div class="absolute inset-0">
+        <img src="https://picsum.photos/seed/oxford-medical/1920/1080.jpg" alt="" class="w-full h-full object-cover" aria-hidden="true">
+        <div class="hero-overlay absolute inset-0"></div>
+      </div>
+      <!-- Decorative Elements -->
+      <div class="absolute top-0 right-0 w-96 h-96 bg-teal-500 rounded-full blur-[120px] opacity-10" aria-hidden="true"></div>
+      <div class="absolute bottom-0 left-0 w-80 h-80 bg-oxford-500 rounded-full blur-[100px] opacity-20" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 pt-32 pb-20 md:pt-40 md:pb-28 w-full">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <!-- Text Content -->
+          <div class="order-2 lg:order-1">
+            <div class="reveal">
+              <span class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-teal-200 text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-full mb-6">
+                <span class="iconify" data-icon="mdi:star-four-points" data-width="12"></span>
+                Knight Commander of the Order of Merit
+              </span>
+            </div>
+            <h1 class="reveal reveal-delay-1 font-display text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-white font-bold leading-[1.08] tracking-tight mb-6">
+              Pioneering the Future of
+              <span class="text-teal-300">Cardiothoracic Surgery</span>
+              &amp; Global Health
+            </h1>
+            <p class="reveal reveal-delay-2 text-lg md:text-xl text-white/75 leading-relaxed max-w-xl mb-8">
+              Professor Sir Magdi Yacoub OM, FRS — one of the world's most distinguished cardiac surgeons, whose innovations have saved countless lives and whose humanitarian vision continues to transform healthcare for children across the globe.
+            </p>
+            <div class="reveal reveal-delay-3 flex flex-wrap gap-4">
+              <a href="#biography" class="inline-flex items-center gap-2 bg-teal-500 text-white font-medium px-7 py-3.5 rounded-lg hover:bg-teal-600 transition-colors duration-200 pulse-teal">
+                Explore His Legacy
+                <span class="iconify" data-icon="mdi:arrow-down" data-width="18"></span>
+              </a>
+              <a href="#innovations" class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/25 text-white font-medium px-7 py-3.5 rounded-lg hover:bg-white/20 transition-colors duration-200">
+                Surgical Innovations
+              </a>
+            </div>
+            <!-- Mini Stats -->
+            <div class="reveal reveal-delay-4 grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-white/15">
+              <div>
+                <div class="text-2xl md:text-3xl font-bold text-white counter-value" data-target="2500" data-suffix="+">0</div>
+                <div class="text-xs text-white/50 tracking-wide uppercase mt-1">Operations</div>
+              </div>
+              <div>
+                <div class="text-2xl md:text-3xl font-bold text-white counter-value" data-target="60" data-suffix="+">0</div>
+                <div class="text-xs text-white/50 tracking-wide uppercase mt-1">Research Scientists</div>
+              </div>
+              <div>
+                <div class="text-2xl md:text-3xl font-bold text-white counter-value" data-target="100" data-suffix="">0</div>
+                <div class="text-xs text-white/50 tracking-wide uppercase mt-1">Surgeries in One Year</div>
+              </div>
+            </div>
+          </div>
+          <!-- Portrait -->
+          <div class="order-1 lg:order-2 flex justify-center reveal">
+            <div class="relative">
+              <div class="w-64 h-64 md:w-80 md:h-80 lg:w-[360px] lg:h-[360px] rounded-full overflow-hidden border-4 border-white/20 shadow-2xl">
+                <img src="https://picsum.photos/seed/surgeon-portrait/720/720.jpg" alt="Professor Sir Magdi Yacoub" class="w-full h-full object-cover">
+              </div>
+              <!-- Decorative ring -->
+              <div class="absolute -inset-4 rounded-full border-2 border-dashed border-teal-400/30 animate-[spin_30s_linear_infinite]" aria-hidden="true"></div>
+              <!-- Badge -->
+              <div class="absolute -bottom-2 -right-2 bg-oxford-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg border-2 border-white">
+                OM FRS FRCS
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator" aria-hidden="true">
+        <div class="flex flex-col items-center gap-2 text-white/40">
+          <span class="text-[10px] tracking-widest uppercase">Scroll</span>
+          <span class="iconify" data-icon="mdi:chevron-down" data-width="20"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS BAR ============ -->
+    <section class="bg-oxford-500 py-6 relative overflow-hidden" aria-label="Key statistics">
+      <div class="stripe-oxford absolute inset-0 opacity-5" aria-hidden="true"></div>
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center">
+          <div class="reveal">
+            <div class="text-3xl md:text-4xl font-bold text-white counter-value" data-target="2500" data-suffix="+">0</div>
+            <div class="text-xs text-white/50 tracking-wider uppercase mt-1">Lifesaving Operations</div>
+          </div>
+          <div class="reveal reveal-delay-1">
+            <div class="text-3xl md:text-4xl font-bold text-teal-300 counter-value" data-target="1000" data-suffix="+">0</div>
+            <div class="text-xs text-white/50 tracking-wider uppercase mt-1">Scientific Publications</div>
+          </div>
+          <div class="reveal reveal-delay-2">
+            <div class="text-3xl md:text-4xl font-bold text-white counter-value" data-target="60" data-suffix="+">0</div>
+            <div class="text-xs text-white/50 tracking-wider uppercase mt-1">Research Scientists Led</div>
+          </div>
+          <div class="reveal reveal-delay-3">
+            <div class="text-3xl md:text-4xl font-bold text-teal-300 counter-value" data-target="100" data-suffix="">0</div>
+            <div class="text-xs text-white/50 tracking-wider uppercase mt-1">Surgeries in Single Year (Record)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BIOGRAPHY / TIMELINE ============ -->
+    <section id="biography" class="py-24 md:py-32 bg-pearl relative" aria-labelledby="bio-heading">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-20">
+          <span class="reveal inline-block text-teal-500 text-xs font-semibold tracking-widest uppercase mb-4">A Life of Dedication</span>
+          <h2 id="bio-heading" class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl text-oxford-500 font-bold tracking-tight mb-6">A Remarkable Journey</h2>
+          <p class="reveal reveal-delay-2 text-slate-500 text-lg leading-relaxed">From a young student in Cairo to one of the most celebrated surgeons in medical history — seven decades of relentless pursuit of excellence.</p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="relative max-w-5xl mx-auto">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <!-- 1957 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot active-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 md:pr-16 md:text-right order-2 md:order-1 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">1957</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Cairo University — MB BCh</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Graduated from Cairo University with a Bachelor of Medicine, Bachelor of Surgery. The early spark that ignited a lifetime commitment to healing hearts.</p>
+              </div>
+            </div>
+            <div class="md:w-1/2 order-1 md:order-2"></div>
+          </div>
+
+          <!-- 1962 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 order-2"></div>
+            <div class="md:w-1/2 md:pl-16 order-2 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">1962</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Moved to the United Kingdom</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Relocated to England to pursue advanced surgical training, joining the National Heart Hospital and beginning his transformative work in cardiac surgery.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 1973 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 md:pr-16 md:text-right order-2 md:order-1 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">1973</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Consultant Cardiothoracic Surgeon at Harefield</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Appointed Consultant at Harefield Hospital, where he would build one of the world's most renowned cardiac surgical units and perform groundbreaking operations.</p>
+              </div>
+            </div>
+            <div class="md:w-1/2 order-1 md:order-2"></div>
+          </div>
+
+          <!-- 1980 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 order-2"></div>
+            <div class="md:w-1/2 md:pl-16 order-2 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">1980</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Pioneered the Ross Procedure</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Refined and popularised the Ross Procedure (pulmonary autograft), revolutionising aortic valve replacement by using the patient's own valve for superior longevity.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 1983 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot active-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 md:pr-16 md:text-right order-2 md:order-1 mt-6 md:mt-0">
+              <div class="bg-oxford-500 rounded-2xl p-6 md:p-8 shadow-lg card-hover">
+                <span class="text-teal-300 text-sm font-bold tracking-wider">1983</span>
+                <h3 class="font-display text-xl text-white font-semibold mt-2 mb-3">First UK Heart-Lung Transplant</h3>
+                <p class="text-white/70 text-sm leading-relaxed">Performed the United Kingdom's first combined heart-lung transplant at Harefield Hospital, a landmark moment in British surgical history that opened new frontiers in transplant medicine.</p>
+                <div class="mt-4 inline-flex items-center gap-1.5 text-teal-300 text-xs font-semibold">
+                  <span class="iconify" data-icon="mdi:star" data-width="14"></span>
+                  Landmark Achievement
+                </div>
+              </div>
+            </div>
+            <div class="md:w-1/2 order-1 md:order-2"></div>
+          </div>
+
+          <!-- 1995 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 order-2"></div>
+            <div class="md:w-1/2 md:pl-16 order-2 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">1995</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Founded Chain of Hope</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Established Chain of Hope, a charitable organisation dedicated to providing life-saving cardiac surgery to children in developing countries — bringing hope where it's needed most.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2004 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 md:pr-16 md:text-right order-2 md:order-1 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">2004</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Aswan Heart Centre Opens</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Inaugurated the Aswan Heart Centre in Egypt, a state-of-the-art facility providing free cardiac care to underprivileged patients and training the next generation of surgeons.</p>
+              </div>
+            </div>
+            <div class="md:w-1/2 order-1 md:order-2"></div>
+          </div>
+
+          <!-- 2014 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center mb-16 md:mb-20">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 order-2"></div>
+            <div class="md:w-1/2 md:pl-16 order-2 mt-6 md:mt-0">
+              <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-100 card-hover">
+                <span class="text-teal-500 text-sm font-bold tracking-wider">2014</span>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold mt-2 mb-3">Order of Merit (OM)</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Appointed to the Order of Merit by Her Majesty Queen Elizabeth II — one of only 24 living members, recognising individuals of the greatest distinction in the Commonwealth.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2025 -->
+          <div class="reveal relative flex flex-col md:flex-row items-center">
+            <div class="timeline-dot active-dot" aria-hidden="true"></div>
+            <div class="md:w-1/2 md:pr-16 md:text-right order-2 md:order-1 mt-6 md:mt-0">
+              <div class="bg-teal-500 rounded-2xl p-6 md:p-8 shadow-lg card-hover">
+                <span class="text-teal-100 text-sm font-bold tracking-wider">2025</span>
+                <h3 class="font-display text-xl text-white font-semibold mt-2 mb-3">BHF Lifetime Achievement Award</h3>
+                <p class="text-white/85 text-sm leading-relaxed">Honoured with the British Heart Foundation Lifetime Achievement Award, crowning a career that has spanned nearly seven decades and transformed cardiovascular medicine worldwide.</p>
+                <div class="mt-4 inline-flex items-center gap-1.5 text-white text-xs font-semibold">
+                  <span class="iconify" data-icon="mdi:trophy" data-width="14"></span>
+                  Current
+                </div>
+              </div>
+            </div>
+            <div class="md:w-1/2 order-1 md:order-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SURGICAL INNOVATIONS ============ -->
+    <section id="innovations" class="py-24 md:py-32 bg-white relative" aria-labelledby="innovations-heading">
+      <!-- Decorative -->
+      <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-teal-300 to-transparent opacity-30" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-20">
+          <span class="reveal inline-block text-teal-500 text-xs font-semibold tracking-widest uppercase mb-4">Surgical Breakthroughs</span>
+          <h2 id="innovations-heading" class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl text-oxford-500 font-bold tracking-tight mb-6">Innovations That Redefined Surgery</h2>
+          <p class="reveal reveal-delay-2 text-slate-500 text-lg leading-relaxed">Three landmark procedures that bear his influence and continue to shape the future of cardiac surgery worldwide.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Ross Procedure -->
+          <div class="reveal card-hover bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm group">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://picsum.photos/seed/heart-valve-surgery/600/400.jpg" alt="Ross Procedure illustration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-oxford-500/60 to-transparent"></div>
+              <div class="absolute bottom-4 left-4">
+                <span class="bg-teal-500 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">Valve Surgery</span>
+              </div>
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-display text-xl text-oxford-500 font-semibold mb-3">The Ross Procedure</h3>
+              <p class="text-slate-500 text-sm leading-relaxed mb-4">A revolutionary aortic valve replacement technique using the patient's own pulmonary valve, eliminating the need for lifelong anticoagulation and providing superior hemodynamic performance.</p>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Autograft for natural durability
+                </li>
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  No blood thinners required
+                </li>
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Excellent long-term outcomes
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Arterial Switch -->
+          <div class="reveal reveal-delay-1 card-hover bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm group">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://picsum.photos/seed/cardiac-arterial/600/400.jpg" alt="Arterial Switch illustration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-oxford-500/60 to-transparent"></div>
+              <div class="absolute bottom-4 left-4">
+                <span class="bg-oxford-500 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">Congenital</span>
+              </div>
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-display text-xl text-oxford-500 font-semibold mb-3">Arterial Switch Operation</h3>
+              <p class="text-slate-500 text-sm leading-relaxed mb-4">A life-saving correction for transposition of the great arteries in newborns. Sir Magdi's refinements transformed this once-fatal congenital defect into a treatable condition with excellent survival rates.</p>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Corrects TGA in neonates
+                </li>
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Anatomical correction approach
+                </li>
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Dramatically improved survival
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bridge to Recovery -->
+          <div class="reveal reveal-delay-2 card-hover bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm group">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://picsum.photos/seed/heart-assist-device/600/400.jpg" alt="LVAD Bridge to Recovery illustration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-oxford-500/60 to-transparent"></div>
+              <div class="absolute bottom-4 left-4">
+                <span class="bg-teal-600 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full">Heart Failure</span>
+              </div>
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-display text-xl text-oxford-500 font-semibold mb-3">Bridge to Recovery (LVAD)</h3>
+              <p class="text-slate-500 text-sm leading-relaxed mb-4">Pioneered the concept of using Left Ventricular Assist Devices as a bridge to myocardial recovery, demonstrating that some failing hearts can heal themselves with mechanical support.</p>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Ventricle unloading therapy
+                </li>
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Avoids transplant in select cases
+                </li>
+                <li class="flex items-start gap-2 text-sm text-slate-600">
+                  <span class="iconify text-teal-500 mt-0.5 flex-shrink-0" data-icon="mdi:check-circle" data-width="16"></span>
+                  Paradigm shift in heart failure
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PHILANTHROPY ============ -->
+    <section id="philanthropy" class="py-24 md:py-32 bg-oxford-500 relative overflow-hidden" aria-labelledby="philanthropy-heading">
+      <!-- Decorative -->
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-teal-500 rounded-full blur-[140px] opacity-10" aria-hidden="true"></div>
+      <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-teal-400 rounded-full blur-[120px] opacity-8" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-20">
+          <span class="reveal inline-block text-teal-300 text-xs font-semibold tracking-widest uppercase mb-4">Humanitarian Impact</span>
+          <h2 id="philanthropy-heading" class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl text-white font-bold tracking-tight mb-6">Healing Hearts Across Borders</h2>
+          <p class="reveal reveal-delay-2 text-white/60 text-lg leading-relaxed">Beyond the operating theatre, Sir Magdi's greatest legacy may be his unwavering commitment to children who would otherwise have no access to life-saving cardiac care.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+          <!-- Chain of Hope -->
+          <div class="reveal card-hover bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden group">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://picsum.photos/seed/children-hope/800/500.jpg" alt="Chain of Hope medical mission" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-oxford-900/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <div class="inline-flex items-center gap-2 bg-teal-500/90 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full mb-3">
+                  <span class="iconify" data-icon="mdi:link-variant" data-width="12"></span>
+                  Founded 1995
+                </div>
+                <h3 class="font-display text-2xl text-white font-semibold">Chain of Hope</h3>
+              </div>
+            </div>
+            <div class="p-6 md:p-8">
+              <p class="text-white/70 text-sm leading-relaxed mb-6">Chain of Hope provides free cardiac surgery to children from developing countries. Medical teams fly to remote regions, treat children with congenital heart disease, and build local capacity through training programmes.</p>
+              <div class="grid grid-cols-3 gap-4 mb-6">
+                <div class="text-center">
+                  <div class="text-xl font-bold text-teal-300">30+</div>
+                  <div class="text-[10px] text-white/40 tracking-wider uppercase mt-1">Countries</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-xl font-bold text-teal-300">1000s</div>
+                  <div class="text-[10px] text-white/40 tracking-wider uppercase mt-1">Children Treated</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-xl font-bold text-teal-300">50+</div>
+                  <div class="text-[10px] text-white/40 tracking-wider uppercase mt-1">Medical Teams</div>
+                </div>
+              </div>
+              <a href="#" class="inline-flex items-center gap-2 text-teal-300 text-sm font-medium hover:text-teal-200 transition-colors">
+                Learn More
+                <span class="iconify" data-icon="mdi:arrow-right" data-width="16"></span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Aswan Heart Centre -->
+          <div class="reveal reveal-delay-1 card-hover bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden group">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://picsum.photos/seed/aswan-centre/800/500.jpg" alt="Aswan Heart Centre building" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-oxford-900/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <div class="inline-flex items-center gap-2 bg-oxford-400/90 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1 rounded-full mb-3">
+                  <span class="iconify" data-icon="mdi:hospital-building" data-width="12"></span>
+                  Established 2004
+                </div>
+                <h3 class="font-display text-2xl text-white font-semibold">Aswan Heart Centre</h3>
+              </div>
+            </div>
+            <div class="p-6 md:p-8">
+              <p class="text-white/70 text-sm leading-relaxed mb-6">A state-of-the-art cardiac centre in Upper Egypt providing free, world-class cardiovascular care to the most underprivileged populations. The centre also serves as a research and training hub for African surgeons.</p>
+              <div class="grid grid-cols-3 gap-4 mb-6">
+                <div class="text-center">
+                  <div class="text-xl font-bold text-teal-300">Free</div>
+                  <div class="text-[10px] text-white/40 tracking-wider uppercase mt-1">All Treatment</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-xl font-bold text-teal-300">300+</div>
+                  <div class="text-[10px] text-white/40 tracking-wider uppercase mt-1">Annual Surgeries</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-xl font-bold text-teal-300">200+</div>
+                  <div class="text-[10px] text-white/40 tracking-wider uppercase mt-1">Staff Members</div>
+                </div>
+              </div>
+              <a href="#" class="inline-flex items-center gap-2 text-teal-300 text-sm font-medium hover:text-teal-200 transition-colors">
+                Learn More
+                <span class="iconify" data-icon="mdi:arrow-right" data-width="16"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quote -->
+        <div class="reveal mt-16 max-w-3xl mx-auto text-center">
+          <span class="iconify text-teal-400/30 mx-auto mb-4" data-icon="mdi:format-quote-open" data-width="48"></span>
+          <blockquote class="font-display text-xl md:text-2xl text-white/90 italic leading-relaxed">
+            "I believe that every child, regardless of where they are born, deserves the chance to live a full and healthy life. Medicine should have no borders."
+          </blockquote>
+          <cite class="block mt-4 text-teal-300 text-sm font-medium not-italic">— Professor Sir Magdi Yacoub</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS ============ -->
+    <section id="awards" class="py-24 md:py-32 bg-pearl relative" aria-labelledby="awards-heading">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="reveal inline-block text-teal-500 text-xs font-semibold tracking-widest uppercase mb-4">Recognition & Honours</span>
+          <h2 id="awards-heading" class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl text-oxford-500 font-bold tracking-tight mb-6">A Life Decorated with Honour</h2>
+          <p class="reveal reveal-delay-2 text-slate-500 text-lg leading-relaxed">Search and explore the many awards, honours, and distinctions conferred upon Sir Magdi throughout his extraordinary career.</p>
+        </div>
+
+        <!-- Search / Filter -->
+        <div class="reveal max-w-xl mx-auto mb-12">
+          <div class="relative">
+            <span class="iconify absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" data-icon="mdi:magnify" data-width="20"></span>
+            <input id="awards-search" type="text" placeholder="Search achievements — e.g. Knighthood, Lister Medal, Order of Merit…" class="w-full pl-12 pr-4 py-3.5 bg-white border border-slate-200 rounded-xl text-sm text-slate-700 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-500 transition-all" aria-label="Search awards and achievements">
+          </div>
+          <div id="search-count" class="mt-3 text-xs text-slate-400 text-center hidden"></div>
+        </div>
+
+        <!-- Awards Grid -->
+        <div id="awards-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Award 1 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="order of merit om queen elizabeth royal distinction commonwealth">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-oxford-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-oxford-500" data-icon="mdi:medal" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">2014</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Order of Merit (OM)</h3>
+                <p class="text-slate-500 text-sm mt-1">Appointed by Queen Elizabeth II — one of only 24 living members, the highest civil honour in the Commonwealth.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 2 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="knighthood knight bachelor sir queen royal">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-oxford-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-oxford-500" data-icon="mdi:sword-cross" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">1992</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Knighthood</h3>
+                <p class="text-slate-500 text-sm mt-1">Knighted by Queen Elizabeth II for his services to medicine and cardiothoracic surgery.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 3 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="lister medal royal college surgeons lecture">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-oxford-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-oxford-500" data-icon="mdi:book-award" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">1999</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Lister Medal</h3>
+                <p class="text-slate-500 text-sm mt-1">Awarded by the Royal College of Surgeons for outstanding contributions to surgical science.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 4 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="fellow royal society frs science">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-teal-500" data-icon="mdi:flask" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">1999</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Fellow of the Royal Society (FRS)</h3>
+                <p class="text-slate-500 text-sm mt-1">Elected Fellow in recognition of his seminal contributions to medical science and research.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 5 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="order of the nile egypt grand cordon national honour">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-teal-500" data-icon="mdi:pyramid" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">2011</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Order of the Nile</h3>
+                <p class="text-slate-500 text-sm mt-1">Egypt's highest state honour — Grand Cordon of the Order of the Nile, awarded by the President.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 6 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="guinness world record most heart surgeries operations year">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-amber-500" data-icon="mdi:trophy-award" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">1980s</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Guinness World Record</h3>
+                <p class="text-slate-500 text-sm mt-1">100 heart transplant operations performed in a single year — a world record that remains unbroken.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 7 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="bhf lifetime achievement british heart foundation 2025 award">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-red-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-red-500" data-icon="mdi:heart-pulse" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">2025</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">BHF Lifetime Achievement</h3>
+                <p class="text-slate-500 text-sm mt-1">British Heart Foundation's highest honour for a career dedicated to conquering heart disease.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 8 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="prince mahidol award thailand medicine public health">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-oxford-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-oxford-500" data-icon="mdi:star-circle" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">2000</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Prince Mahidol Award</h3>
+                <p class="text-slate-500 text-sm mt-1">Thailand's most prestigious international award in medicine and public health.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Award 9 -->
+          <div class="award-card card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm" data-keywords="honorary degrees doctorate university cambridge oxford honorary">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center flex-shrink-0">
+                <span class="iconify text-teal-500" data-icon="mdi:school" data-width="24"></span>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-semibold tracking-wider uppercase">Multiple</span>
+                <h3 class="font-display text-lg text-oxford-500 font-semibold mt-0.5">Honorary Doctorates</h3>
+                <p class="text-slate-500 text-sm mt-1">Over 20 honorary degrees from the world's leading universities including Cambridge, Oxford, and Stockholm.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH & PUBLICATIONS ============ -->
+    <section id="research" class="py-24 md:py-32 bg-white relative" aria-labelledby="research-heading">
+      <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-oxford-300 to-transparent opacity-20" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-20">
+          <span class="reveal inline-block text-teal-500 text-xs font-semibold tracking-widest uppercase mb-4">Research & Academic Leadership</span>
+          <h2 id="research-heading" class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl text-oxford-500 font-bold tracking-tight mb-6">Advancing the Frontiers of Knowledge</h2>
+          <p class="reveal reveal-delay-2 text-slate-500 text-lg leading-relaxed">A prolific researcher and mentor, Sir Magdi has authored over 1,000 scientific publications and leads world-class research institutions.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-16">
+          <!-- Imperial College -->
+          <div class="reveal card-hover bg-pearl rounded-2xl p-8 md:p-10 border border-slate-100">
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-oxford-500 flex items-center justify-center">
+                <span class="iconify text-white" data-icon="mdi:university" data-width="28"></span>
+              </div>
+              <div>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold">Imperial College London</h3>
+                <span class="text-sm text-slate-400">Professor of Cardiothoracic Surgery</span>
+              </div>
+            </div>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">Leading research in cardiac regeneration, stem cell therapy, and tissue engineering at one of the world's premier academic institutions. His work explores the molecular mechanisms of heart disease and novel therapeutic approaches.</p>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white rounded-xl p-4 text-center border border-slate-100">
+                <div class="text-2xl font-bold text-oxford-500">1,000+</div>
+                <div class="text-[10px] text-slate-400 tracking-wider uppercase mt-1">Publications</div>
+              </div>
+              <div class="bg-white rounded-xl p-4 text-center border border-slate-100">
+                <div class="text-2xl font-bold text-teal-500">60+</div>
+                <div class="text-[10px] text-slate-400 tracking-wider uppercase mt-1">Research Scientists</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Magdi Yacoub Institute -->
+          <div class="reveal reveal-delay-1 card-hover bg-pearl rounded-2xl p-8 md:p-10 border border-slate-100">
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-teal-500 flex items-center justify-center">
+                <span class="iconify text-white" data-icon="mdi:flask-round-bottom" data-width="28"></span>
+              </div>
+              <div>
+                <h3 class="font-display text-xl text-oxford-500 font-semibold">Magdi Yacoub Institute</h3>
+                <span class="text-sm text-slate-400">Founder & Director of Research</span>
+              </div>
+            </div>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">A world-leading research centre focused on heart valve biology, myocardial regeneration, and stem cell therapies. The institute bridges the gap between laboratory discovery and clinical application.</p>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white rounded-xl p-4 text-center border border-slate-100">
+                <div class="text-2xl font-bold text-oxford-500">H-index</div>
+                <div class="text-[10px] text-slate-400 tracking-wider uppercase mt-1">Top 1%</div>
+              </div>
+              <div class="bg-white rounded-xl p-4 text-center border border-slate-100">
+                <div class="text-2xl font-bold text-teal-500">50,000+</div>
+                <div class="text-[10px] text-slate-400 tracking-wider uppercase mt-1">Citations</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Publication Categories -->
+        <div class="reveal grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm text-center">
+            <div class="w-12 h-12 rounded-xl bg-oxford-50 flex items-center justify-center mx-auto mb-4">
+              <span class="iconify text-oxford-500" data-icon="mdi:heart-flash" data-width="24"></span>
+            </div>
+            <h4 class="font-display text-base text-oxford-500 font-semibold mb-2">Valve Biology</h4>
+            <p class="text-slate-400 text-xs">Structural & cellular research on heart valve function and disease</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm text-center">
+            <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center mx-auto mb-4">
+              <span class="iconify text-teal-500" data-icon="mdi:dna" data-width="24"></span>
+            </div>
+            <h4 class="font-display text-base text-oxford-500 font-semibold mb-2">Stem Cell Therapy</h4>
+            <p class="text-slate-400 text-xs">Regenerative approaches for myocardial repair and recovery</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm text-center">
+            <div class="w-12 h-12 rounded-xl bg-oxford-50 flex items-center justify-center mx-auto mb-4">
+              <span class="iconify text-oxford-500" data-icon="mdi:swap-horizontal" data-width="24"></span>
+            </div>
+            <h4 class="font-display text-base text-oxford-500 font-semibold mb-2">Transplantation</h4>
+            <p class="text-slate-400 text-xs">Advancing organ preservation and transplant outcomes</p>
+          </div>
+          <div class="card-hover bg-white rounded-2xl p-6 border border-slate-100 shadow-sm text-center">
+            <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center mx-auto mb-4">
+              <span class="iconify text-teal-500" data-icon="mdi:molecule" data-width="24"></span>
+            </div>
+            <h4 class="font-display text-base text-oxford-500 font-semibold mb-2">Tissue Engineering</h4>
+            <p class="text-slate-400 text-xs">Growing replacement tissues for the next generation of surgery</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / CTA ============ -->
+    <section id="contact" class="py-24 md:py-32 bg-gradient-to-br from-oxford-500 via-oxford-600 to-oxford-700 relative overflow-hidden" aria-labelledby="contact-heading">
+      <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-teal-500 rounded-full blur-[160px] opacity-10" aria-hidden="true"></div>
+      <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-teal-400 rounded-full blur-[120px] opacity-8" aria-hidden="true"></div>
+
+      <div class="max-w-4xl mx-auto px-6 relative z-10 text-center">
+        <span class="reveal inline-block text-teal-300 text-xs font-semibold tracking-widest uppercase mb-4">Get in Touch</span>
+        <h2 id="contact-heading" class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl text-white font-bold tracking-tight mb-6">Continuing the Mission</h2>
+        <p class="reveal reveal-delay-2 text-white/60 text-lg leading-relaxed max-w-2xl mx-auto mb-12">For academic enquiries, collaboration opportunities, speaking engagements, or to support the humanitarian work of Chain of Hope and the Aswan Heart Centre.</p>
+
+        <div class="reveal reveal-delay-3 grid sm:grid-cols-3 gap-6 mb-12">
+          <a href="#" class="card-hover bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 text-center group">
+            <div class="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+              <span class="iconify text-teal-300" data-icon="mdi:email-outline" data-width="24"></span>
+            </div>
+            <h3 class="text-white font-medium text-sm mb-1">Academic Enquiries</h3>
+            <p class="text-white/40 text-xs">Imperial College London</p>
+          </a>
+          <a href="#" class="card-hover bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 text-center group">
+            <div class="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+              <span class="iconify text-teal-300" data-icon="mdi:hand-heart" data-width="24"></span>
+            </div>
+            <h3 class="text-white font-medium text-sm mb-1">Support Chain of Hope</h3>
+            <p class="text-white/40 text-xs">Donate & Volunteer</p>
+          </a>
+          <a href="#" class="card-hover bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 text-center group">
+            <div class="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform">
+              <span class="iconify text-teal-300" data-icon="mdi:microphone-variant" data-width="24"></span>
+            </div>
+            <h3 class="text-white font-medium text-sm mb-1">Speaking Requests</h3>
+            <p class="text-white/40 text-xs">Conferences & Events</p>
+          </a>
+        </div>
+
+        <a href="mailto:contact@magdiyacoub.org" class="reveal reveal-delay-4 inline-flex items-center gap-2 bg-teal-500 text-white font-medium px-8 py-4 rounded-xl hover:bg-teal-600 transition-colors duration-200 shadow-lg shadow-teal-500/20">
+          <span class="iconify" data-icon="mdi:email-fast-outline" data-width="20"></span>
+          Send a Message
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-oxford-900 py-16" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <!-- Brand -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-teal-500 flex items-center justify-center">
+              <span class="font-display text-white text-lg font-bold">MY</span>
+            </div>
+            <div>
+              <span class="font-display text-white text-lg font-semibold tracking-tight">Sir Magdi Yacoub</span>
+              <span class="block text-[10px] text-white/30 tracking-widest uppercase">OM • FRS • FRCS</span>
+            </div>
+          </div>
+          <p class="text-white/40 text-sm leading-relaxed max-w-xs">Professor of Cardiothoracic Surgery at Imperial College London. Pioneer. Humanitarian. Knight of the Order of Merit.</p>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-white font-medium text-sm mb-4">Explore</h4>
+          <ul class="space-y-2">
+            <li><a href="#biography" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Biography</a></li>
+            <li><a href="#innovations" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Innovations</a></li>
+            <li><a href="#philanthropy" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Philanthropy</a></li>
+            <li><a href="#awards" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Awards</a></li>
+            <li><a href="#research" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Research</a></li>
+          </ul>
+        </div>
+        <!-- External Links -->
+        <div>
+          <h4 class="text-white font-medium text-sm mb-4">Associated Organisations</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Imperial College London</a></li>
+            <li><a href="#" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Chain of Hope</a></li>
+            <li><a href="#" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Aswan Heart Centre</a></li>
+            <li><a href="#" class="text-white/40 text-sm hover:text-teal-400 transition-colors">Magdi Yacoub Institute</a></li>
+            <li><a href="#" class="text-white/40 text-sm hover:text-teal-400 transition-colors">British Heart Foundation</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-white/25 text-xs">&copy; 2025 Magdi Yacoub Foundation. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="text-white/25 hover:text-teal-400 transition-colors" aria-label="Twitter">
+            <span class="iconify" data-icon="mdi:twitter" data-width="18"></span>
+          </a>
+          <a href="#" class="text-white/25 hover:text-teal-400 transition-colors" aria-label="LinkedIn">
+            <span class="iconify" data-icon="mdi:linkedin" data-width="18"></span>
+          </a>
+          <a href="#" class="text-white/25 hover:text-teal-400 transition-colors" aria-label="ResearchGate">
+            <span class="iconify" data-icon="mdi:school" data-width="18"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button id="back-to-top" class="fixed bottom-6 right-6 z-40 w-12 h-12 bg-oxford-500 text-white rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-oxford-600" aria-label="Back to top">
+    <span class="iconify" data-icon="mdi:chevron-up" data-width="24"></span>
+  </button>
+
+  <!-- ============ JAVASCRIPT ============ -->
+  <script>
+    // === NAVBAR SCROLL EFFECT ===
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('nav-scrolled');
+      } else {
+        navbar.classList.remove('nav-scrolled');
+      }
+    });
+
+    // === MOBILE MENU ===
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    let menuOpen = false;
+
+    mobileMenuBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.setAttribute('data-icon', menuOpen ? 'mdi:close' : 'mdi:menu');
+      mobileMenuBtn.setAttribute('aria-expanded', menuOpen);
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        menuOpen = false;
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('data-icon', 'mdi:menu');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // === SCROLL REVEAL ===
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // === ANIMATED COUNTERS ===
+    const counters = document.querySelectorAll('.counter-value');
+    let countersAnimated = new Set();
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersAnimated.has(entry.target)) {
+          countersAnimated.add(entry.target);
+          animateCounter(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach(counter => counterObserver.observe(counter));
+
+    function animateCounter(el) {
+      const target = parseInt(el.getAttribute('data-target'));
+      const suffix = el.getAttribute('data-suffix') || '';
+      const duration = 2000;
+      const startTime = performance.now();
+
+      function update(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        // Ease-out cubic
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(eased * target);
+
+        el.textContent = current.toLocaleString() + suffix;
+
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        }
+      }
+
+      requestAnimationFrame(update);
+    }
+
+    // === AWARDS SEARCH ===
+    const searchInput = document.getElementById('awards-search');
+    const awardsGrid = document.getElementById('awards-grid');
+    const awardCards = awardsGrid.querySelectorAll('.award-card');
+    const searchCount = document.getElementById('search-count');
+
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      awardCards.forEach(card => {
+        const title = card.querySelector('h3').textContent.toLowerCase();
+        const description = card.querySelector('p').textContent.toLowerCase();
+        const year = card.querySelector('span').textContent.toLowerCase();
+        const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
+
+        const isMatch = !query ||
+          title.includes(query) ||
+          description.includes(query) ||
+          year.includes(query) ||
+          keywords.includes(query);
+
+        if (isMatch) {
+          card.classList.remove('award-hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('award-hidden');
+        }
+      });
+
+      if (query) {
+        searchCount.classList.remove('hidden');
+        searchCount.textContent = `${visibleCount} result${visibleCount !== 1 ? 's' : ''} found`;
+      } else {
+        searchCount.classList.add('hidden');
+      }
+    });
+
+    // === BACK TO TOP ===
+    const backToTop = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 600) {
+        backToTop.classList.remove('opacity-0', 'pointer-events-none');
+        backToTop.classList.add('opacity-100');
+      } else {
+        backToTop.classList.add('opacity-0', 'pointer-events-none');
+        backToTop.classList.remove('opacity-100');
+      }
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // === ACTIVE NAV LINK HIGHLIGHTING ===
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('text-oxford-500', 'font-semibold');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('text-oxford-500', 'font-semibold');
+        }
+      });
+    });
+
+    // === TIMELINE DOT ANIMATION ON SCROLL ===
+    const timelineDots = document.querySelectorAll('.timeline-dot');
+    const dotObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active-dot');
+        }
+      });
+    }, { threshold: 0.5 });
+
+    timelineDots.forEach(dot => dotObserver.observe(dot));
+  </script>
+</body>
+</html>
